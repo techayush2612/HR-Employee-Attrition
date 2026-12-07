@@ -47,3 +47,7 @@ This project analyzes employee attrition using HR data and Machine Learning. The
 
 ## Conclusion
 The project provides insights into employee attrition patterns and helps HR departments understand potential risk factors and develop employee retention strategies.
+
+## Power BI Dashboard
+
+![HR Attrition Dashboard](dashboard.png)
